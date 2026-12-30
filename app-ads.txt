@@ -1,0 +1,2 @@
+# AdMob 또는 광고 네트워크 사용 시 여기에 app-ads.txt 내용을 입력하세요.
+# 예: google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
