@@ -369,6 +369,14 @@ a {
   line-height: 1.55;
 }
 
+.policy-box table.sdk-table {
+  min-width: 760px;
+}
+
+.policy-box table.sdk-table td:last-child {
+  white-space: nowrap;
+}
+
 .policy-box th,
 .policy-box td {
   padding: 10px 12px;
